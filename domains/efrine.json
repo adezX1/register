@@ -1,8 +1,8 @@
 {
-    "owner": {
-        "username": "adezX1"
-    },
-    "records": {
-        "A": ["216.24.57.1"]
-    }
+  "owner": {
+    "username": "adezX1"
+  },
+  "records": {
+    "CNAME": "adez.onrender.com"
+  }
 }
